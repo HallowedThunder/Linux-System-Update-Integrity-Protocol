@@ -39,7 +39,7 @@ sudo sysupdate
 
 ---
 
-## Automation (Optional)
+## Automation (Optional/Not Recommended)
 
 To run the script automatically every day at midnight, add it to your root crontab:
 
